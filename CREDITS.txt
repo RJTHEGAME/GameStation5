@@ -1,0 +1,61 @@
+Game Station 5 - Build 6.6 - credits for the built-in fixes
+===========================================================
+Game Station 5 does these fixes itself, in memory, with one button (Game list > Game Station Fix).
+Nothing is put in the game folder. The signatures and what each hook changes were taken from the
+source code of these fixes - all credit for finding them goes to their makers:
+
+  Final Fantasy VII Rebirth     Lyall - FF7RebirthFix (incl. his compiled HUD callbacks)   MIT, Copyright (c) Lyall
+  Final Fantasy XVI             Lyall - FFXVIFix                                             MIT, Copyright (c) Lyall
+  Like a Dragon: Ishin!         Lyall - IshinFix 1.0.4                                       MIT, Copyright (c) 2022 Lyall
+  Yakuza / Like a Dragon games  Lyall - DragonTweak 0.0.4 (Kiwami 3: experimental, same spots) MIT, Copyright (c) 2025 Lyall
+  Clair Obscur: Expedition 33   Lyall - ClairObscurFix 0.0.11                                MIT, Copyright (c) 2025 Lyall
+  GTA Trilogy DE / UE4 generic  PhantomGamers - SUWSF (GTA patch set: Nexus mod 939)         MIT, Copyright (c) 2021 PhantomGamers
+
+Outside files carried (baked into the exe from the Fixes folder):
+  Resident Evil / RE Engine     praydog - REFramework (monolithic build), dinput8.dll        MIT, Copyright (c) praydog
+                                One dinput8.dll for every RE Engine game in the Game list (DD2, RE2/3/4/7/8/9, MH Wilds / Rise, DMC5).
+                                Installed next to the game EXE (backed up, 'Undo fix' / Remove takes it out).
+                                Baked in from Fixes\REFRAMEWORK\dinput8.dll. The REFramework page can also get praydog's newest
+                                nightly from his GitHub.
+  OptiScaler + DLSS 5 NR        dag (Dagherbou) - OptiScaler_DLSSNR fork                     github.com/Dagherbou/OptiScaler_DLSSNR
+                                built on OptiScaler by cdozdil, nitec + contributors          GPL-3.0, github.com/optiscaler/OptiScaler
+                                colour composition from RenoDX by clshortfuse                MIT, Copyright (c) 2025 Carlos Lopez Jr.
+                                with AMD FidelityFX (AMD), XeSS / XeSS FG / XeLL (Intel) and the D3D12 Agility SDK (Microsoft) -
+                                their licences go into the game's Licenses folder with the files.
+                                Baked in from Fixes\OPTISCALER\ (its CREDITS.txt is shown in the app). Used by the OptiScaler + DLSS 5
+                                page and - without the Neural Rendering files - the AMD NR page.
+                                NVIDIA's nvngx_dlssnr.dll is NOT carried (not redistributable): copied from your own driver files.
+
+Lyall's licence text: LICENSE-Lyall.txt. SUWSF and REFramework use the same MIT licence text, with the
+copyright lines above.
+
+Downloaded when you press Install (not carried in the exe) - OptiScaler + DLSS 5 page / AMD NR page:
+  OptiScaler (official stable)  cdozdil, nitec, TheRazerMD + contributors - github.com/optiscaler/OptiScaler   GPL-3.0
+  OptiScaler (official nightly) the OptiScaler team - github.com/optiscaler/OptiScaler-nightly                  GPL-3.0
+  optiscaler-dlss5              Skynizz - github.com/Skynizz/optiscaler-dlss5 (built on dag's fork + OptiScaler) GPL-3.0
+  OptiScaler_DLSSNR             dag (Dagherbou) - github.com/Dagherbou/OptiScaler_DLSSNR                        GPL-3.0
+  The credit for the one you installed is written in the log.
+
+Downloaded when you press Install (not carried in the exe) - Shaders page > DXVK (5.2, VERY EXPERIMENTAL):
+  DXVK                          Philip Rebohle (doitsujin) + contributors - github.com/doitsujin/dxvk          zlib licence
+                                Only the DLLs the game needs (d3d8 / d3d9 / d3d10core / d3d11 / dxgi) go next to its EXE, backed up.
+
+Downloaded when you press Compile test (not carried in the exe) - Shaders page (5.4):
+  DirectXShaderCompiler (DXC)   Microsoft - github.com/microsoft/DirectXShaderCompiler                        LLVM / NCSA licence
+                                Only used to make the Compile test's small DXIL test shaders. Kept in %LOCALAPPDATA%\GameStation5\DXC.
+  AMD GPU Services (AGS) 6.3   AMD - github.com/GPUOpen-LibrariesAndSDKs/AGS_SDK (amd_ags_x64.dll)            MIT licence
+                                AMD PCs only: the Compile test creates its test device through it, like big games do.
+                                Kept in %LOCALAPPDATA%\GameStation5\AGS.
+
+The Console Cope jokes (4.0) are Game Station 5's own, plus a few from SKHYJINX (marked '- SKHYJINX' in the log).
+
+Header title font (5.0, only when Orbitron-Black.ttf / title.ttf is baked in):
+  Orbitron                      Matt McInerney - github.com/theleagueof/orbitron           SIL Open Font License 1.1
+                                Copyright (c) 2009, Matt McInerney. Without it the title uses Windows' own Bahnschrift.
+
+The Mods page only links to ReShade (crosire), Nexus Mods, PCGamingWiki, Ultimate ASI Loader (ThirteenAG)
+and Special K - nothing from them is carried in the exe.
+
+HUD temps (6.2): GPU temps come from NVIDIA's NVAPI / AMD's ADL (the drivers' own APIs). CPU + RAM temps are read from
+HWiNFO's shared memory when you run HWiNFO (Martin Malik, REALiX - hwinfo.com), or the CPU temp from MSI Afterburner's
+shared memory (MSI / Unwinder - layout from the RTSS SDK's MAHMSharedMemory.h). Nothing from either is carried in the exe.

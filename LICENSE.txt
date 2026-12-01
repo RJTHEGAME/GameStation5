@@ -1,0 +1,34 @@
+GAME STATION 5 LICENCE
+======================
+Copyright (c) 2026 RJTHEGAME. All rights reserved.
+Game Station 5 (formerly PC Gamer 4 Life / Ultrawide Fixer), created by RJTHEGAME.
+
+Game Station 5 is free and source-available: the code is public to read and build, but it stays RJTHEGAME's.
+You're welcome to use it - you just can't take it over.
+
+YOU MAY
+  - Download, build and use Game Station 5 for free.
+  - Share the official builds and zips, unchanged, with this licence and the credits kept in.
+  - Read the source code, build it yourself and change it for your own personal use.
+  - Make videos, guides and reviews about it.
+
+YOU MAY NOT (without written permission from RJTHEGAME)
+  - Sell it, charge for it, or put it behind a paywall - or any part of it.
+  - Rename, rebrand or re-release it, or a changed version of it, as your own app.
+  - Copy its code, its own fixes, its design, its name, logo, mascots or Console Cope jokes into another project.
+  - Remove or change the credits, the "created by RJTHEGAME" lines, or this licence.
+
+PARTS MADE BY OTHERS
+  Game Station 5 includes or uses work by other people. Those parts belong to their makers and stay under their own
+  licences, which come first for those parts - see CREDITS.txt and LICENSE-Lyall.txt:
+    Lyall's fixes (MIT), PhantomGamers' SUWSF (MIT), praydog's REFramework (MIT), OptiScaler and its forks (GPL-3.0),
+    DXVK (zlib), Microsoft's DirectXShaderCompiler (LLVM / NCSA), AMD AGS (MIT), the Orbitron font (SIL OFL 1.1),
+    and Console Cope jokes from SKHYJINX (used with permission).
+  This licence covers RJTHEGAME's own work only.
+
+NO WARRANTY
+  Game Station 5 is provided "as is", without any warranty. Use it at your own risk. RJTHEGAME isn't responsible for
+  any damage, lost saves, bans or other problems from using it. Made for single-player and offline games - don't use
+  it on games with anti-cheat.
+
+Questions or permission requests: contact RJTHEGAME.
